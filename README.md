@@ -57,7 +57,7 @@ Para minerar criptomoedas, você deve resolver problemas matemáticos. Embora pa
 Por último, mas não menos importante, o Protocolo-Caramelo pretende ser um jogo leve e portátil a qualquer dispositivo, dado que está sendo desenvolvido na linguagem _C_ usando da biblioteca gráfica _**SDL**_.
 
 ## 2 Execução
-Para compilar o jogo em sua máquina local usando os métoods listados abaixo, garanta que o seu sistema operacional seja Windows 11 com a última versão estável do WSL ou Linux com Wayland.
+Para compilar o jogo em sua máquina local usando dos métodos listados abaixo, garanta que o seu sistema operacional seja Windows 11 com a última versão estável do WSL ou Linux com Wayland.
 
 ### 2.1 Execução Web
 Para executar o site do jogo localmente em sua máquina, você deve, após a clonagem do repositório, acessar o diretório <a href="https://github.com/Protocolo-Caramelo/Protocolo-Caramelo/tree/web/web">./web</a> e executar ./run.sh em qualquer terminal que suporte a linguagem shell, tal como _Bash_, _Powershell_, _Zh_ etc.
@@ -101,6 +101,7 @@ cmake --build __build_windows_devquote__
 ```
 
 ## 3 Ficha Técnica
+### 3 Arquitetura
 ### 3.1 Arquitetura Web
 ### 3.2 Arquitetura Protocolo-Caramelo
 ### 3.2.1 UML
