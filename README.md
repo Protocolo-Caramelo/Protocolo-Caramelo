@@ -1,47 +1,53 @@
 # Protocolo-Caramelo
 > Em meio ao desespero da vida pessoal e financeira de um mundo em decadência, Pedro, um pacato cidadão da civilização, reencontra não só um velho amigo, mas também uma forma de recomeçar a viver a vida. Acompanhe-o, guie-o e tenha fé pela sua jornada, enquanto administra a sua renda de *caramelos* e relações humanas.
 ## Sumário
-<p align="center">
-  <a href="">1 ……………………………………………………… Introdução</a>
-  <br>
-  <!-- Execução-->
-  <a href="">2 ………………………………………………………… Execução</a>
-  <br>
-  <a href="">2.1 ……………………………………………………… Exe. Web</a>
-  <br>
-  <a href="">2.2 ………………………………………………………… Exe. P-C</a>
-  <br>
-  <!-- Ficha técnica -->
-  <a href="">3 …………………………………………………… Ficha técnica</a>
-  <br>
-  <a href="">3.1 …………………………………………………… Arquitetura</a>
-  <br>
-  <a href="">3.1.1 …………………………………………………… Arq. Web</a>
-  <br>
-  <a href="">3.1.2 ……………………………………………………… Arq. P-C</a>
-  <br>
-  <!-- Mecânicas -->
-  <a href="">4 ………………………………………………………… Mecânicas</a>
-  <br>
-  <a href="">4.1 ……………………………………………………………… Saúde</a>
-  <br>
-  <a href="">4.2 …………………………………………………………… Energia</a>
-  <br>
-  <a href="">4.3 ………………………………………………………………… Sono</a>
-  <br>
-  <a href="">4.4 ………………………………………………………… Caramelos</a>
-  <br>
-  <a href="">4.5 ……………………………………………………………… Tempo</a>
-  <br>
-  <a href="">4.6 …………………………………… Problemas Matemáticos</a>
-  <br>
-  <a href="">4.7 ……………………………………………………………… Dívidas</a>
-  <br>
-  <a href="">4.7 …………………………………………………………… Dialógos</a>
-  <br>
-  <!--Sobre nós -->
-  <a href="">5 …………………………………………………………… Sobre nós</a>
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="left">
+    <a href="#1-introdução">1 ………………………………………………………………… Introdução</a>
+    <!-- Execução-->
+    <br>
+    <a href="#2-execução">2 …………………………………………………………………… Execução</a>
+    <br>
+    <a href="#21-execução-web">2.1 ………………………………………………………………… Exe. Web</a>
+    <br>
+    <a href="#21-execução-protocolo-caramelo">2.2 …………………………………………………………………… Exe. PC</a>
+    <!-- Ficha técnica -->
+    <br>
+    <a href="#3-ficha-técnica">3 ……………………………………………………………… Ficha técnica</a>
+    <br>
+    <a href="">3.1 ……………………………………………………………… Arquitetura</a>
+    <br>
+    <a href="#31-arquitetura-web">3.1.1 ………………………………………………………………. Arq. Web</a>
+    <br>
+    <a href="#32-arquitetura-protocolo-caramelo">3.1.2 …………………………………………………………………. Arq. PC</a>
+    <!-- Mecânicas -->
+    <br>
+    <a href="#4-mecânicas">4 ………………………………………………………………….. Mecânicas</a>
+    <br>
+    <a href="#41-saúde">4.1 ……………………………………………………………………… Saúde</a>
+    <br>
+    <a href="#42-energia">4.2 ……………………………………………………………………. Energia</a>
+    <br>
+    <a href="#43-sono">4.3 ……………………………………………………………………….. Sono</a>
+    <br>
+    <a href="#44-caramelos">4.4 ………………………………………………………………. Caramelos</a>
+    <br>
+    <a href="#45-tempo">4.5 …………………………………………………………………….. Tempo</a>
+    <br>
+    <a href="#46-problemas-matemáticos">4.6 …………………………………………. Problemas Matemáticos</a>
+    <br>
+    <a href="#47-dívidas">4.7 ……………………………………………………………………. Dívidas</a>
+    <br>
+    <a href="#48-diálogos">4.8 …………………………………………………………………. Diálogos</a>
+    <!--Sobre nós -->
+    <br>
+    <a href="#5-sobre-nós">5 ………………………………………………………………….. Sobre nós</a>
+    </td>
+  </tr>
+</table>
+</div>
 
 ## 1 Introdução
 Protocolo-Caramelo é um jogo _Point&Click_ sobre mineração de criptomoedas, no qual você controla Pedro e administra tanto o dinheiro quanto suas relações pessoais para sobreviver até o final do jogo. O principal objetivo do jogo é fornecer uma experiência imersiva e introspectiva sobre um indivíduo comum que vive e experiencia uma sociedade em profunda degeneração e autodestruição.
