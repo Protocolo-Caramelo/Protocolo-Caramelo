@@ -5,45 +5,86 @@
 <table>
   <tr>
     <td align="left">
-    <a href="#1-introdução">1 ………………………………………………………………… Introdução</a>
+    <a href="#1-introdução">
+      1 ………………………………………………………………… Introdução
+    </a>
     <!-- Execução-->
     <br>
-    <a href="#2-execução">2 …………………………………………………………………… Execução</a>
+    <a href="#2-execução"
+      >2 …………………………………………………………………… Execução
+    </a>
     <br>
-    <a href="#21-execução-web">2.1 ………………………………………………………………… Exe. Web</a>
+    <a href="#21-execução-web">
+      2.1 ………………………………………………………………… Exe. Web
+    </a>
     <br>
-    <a href="#21-execução-protocolo-caramelo">2.2 …………………………………………………………………… Exe. PC</a>
+    <a href="#21-execução-protocolo-caramelo">
+      2.2 …………………………………………………………………… Exe. PC
+    </a>
     <!-- Ficha técnica -->
     <br>
-    <a href="#3-ficha-técnica">3 ……………………………………………………………… Ficha técnica</a>
+    <a href="#3-ficha-técnica">
+      3 ……………………………………………………………… Ficha técnica
+    </a>
     <br>
-    <a href="">3.1 ……………………………………………………………… Arquitetura</a>
+    <a href="#31-arquitetura">
+      3.1 ……………………………………………………………… Arquitetura
+    </a>
     <br>
-    <a href="#31-arquitetura-web">3.1.1 ………………………………………………………………. Arq. Web</a>
+    <a href="#311-arquitetura-web">
+      3.1.1 ………………………………………………………………. Arq. Web
+    </a>
     <br>
-    <a href="#32-arquitetura-protocolo-caramelo">3.1.2 …………………………………………………………………. Arq. PC</a>
+    <a href="#312-arquitetura-protocolo-caramelo">
+      3.1.2 …………………………………………………………………. Arq. PC
+    </a>
+    <br>
+    <a href="#32-tecnologias-utilizadas">
+      3.2 ……………………………………………… Tecnologias utilizadas
+    </a>
+    <br>
     <!-- Mecânicas -->
     <br>
-    <a href="#4-mecânicas">4 ………………………………………………………………….. Mecânicas</a>
+    <a href="#4-mecânicas">
+      4 ………………………………………………………………….. Mecânicas
+    </a>
     <br>
-    <a href="#41-saúde">4.1 ……………………………………………………………………… Saúde</a>
+    <a href="#41-saúde">
+      4.1 ……………………………………………………………………… Saúde
+    </a>
     <br>
-    <a href="#42-energia">4.2 ……………………………………………………………………. Energia</a>
+    <a href="#42-energia">
+      4.2 ……………………………………………………………………. Energia
+    </a>
     <br>
-    <a href="#43-sono">4.3 ……………………………………………………………………….. Sono</a>
+    <a href="#43-sono">
+      4.3 ……………………………………………………………………….. Sono
+    </a>
     <br>
-    <a href="#44-caramelos">4.4 ………………………………………………………………. Caramelos</a>
+    <a href="#44-caramelos">
+      4.4 ………………………………………………………………. Caramelos
+    </a>
     <br>
-    <a href="#45-tempo">4.5 …………………………………………………………………….. Tempo</a>
+    <a href="#45-tempo">
+      4.5 …………………………………………………………………….. Tempo
+    </a>
     <br>
-    <a href="#46-problemas-matemáticos">4.6 …………………………………………. Problemas Matemáticos</a>
+    <a href="#46-problemas-matemáticos">
+      4.6 …………………………………………. Problemas Matemáticos
+    </a>
     <br>
-    <a href="#47-dívidas">4.7 ……………………………………………………………………. Dívidas</a>
+    <a href="#47-dívidas">
+      4.7 ……………………………………………………………………. Dívidas
+    </a>
     <br>
-    <a href="#48-diálogos">4.8 …………………………………………………………………. Diálogos</a>
+    <a href="#48-diálogos">
+      4.8 …………………………………………………………………. Diálogos
+    </a>
     <!--Sobre nós -->
     <br>
-    <a href="#5-sobre-nós">5 ………………………………………………………………….. Sobre nós</a>
+    <a href="#5-sobre-nós">
+      5 ………………………………………………………………….. Sobre nós
+    </a>
     </td>
   </tr>
 </table>
@@ -101,20 +142,31 @@ cmake --build __build_windows_devquote__
 ```
 
 ## 3 Ficha Técnica
-### 3 Arquitetura
-### 3.1 Arquitetura Web
-### 3.2 Arquitetura Protocolo-Caramelo
-### 3.2.1 UML
-#### 3.2.1.1 Caso de Uso
+### 3.1 Arquitetura
+### 3.1.2 Arquitetura Web
+### 3.1.3 Arquitetura Protocolo-Caramelo
+### 3.1.3.1 UML
+#### 3.1.3.1.1 Caso de Uso
 <img width="3126" height="1804" alt="use case diagram" src="https://github.com/user-attachments/assets/d4e7467e-6322-4a91-b111-b0ad34fe6aad" />
 
-#### 3.2.1.2 Diagrama de Classes
+#### 3.1.3.1.2 Diagrama de Classes
 ##### _Graphical_
 <img width="3011" height="1706" alt="graphical" src="https://github.com/user-attachments/assets/c37dd9dd-e129-4619-af98-91f6158044d0" />
 <hr>
 
 #### _Protocolo-Caramelo_
 <img width="2014" height="1707" alt="ProtocoloCaramelo" src="https://github.com/user-attachments/assets/f0f60468-76ff-4a71-b9f5-1343a46a7050" />
+
+### 3.2 Tecnologias utilizadas
+| Ferramenta     | Versão   |
+|----------------|----------|
+| CMake          | 4.2.3    |
+| GNU GCC        | 15.2.0   |
+| SDL2-dev       | 2.32.10  |
+| SDL2-image-dev | 2.24.0   |
+| SDL2-ttf-dev   | 2.24.0   |
+| mingfw-w64     | 13-win32 |
+| GNU Wget       | 1.25.0   |
 
 ## 4 Mecânicas
 ### 4.1 Saúde
