@@ -142,13 +142,13 @@ cmake --build __build_windows_devquote__
 
 ## 3 Ficha Técnica
 ### 3.1 Arquitetura
-### 3.1.2 Arquitetura Web
-### 3.1.3 Arquitetura Protocolo-Caramelo
-### 3.1.3.1 UML
-#### 3.1.3.1.1 Caso de Uso
+### 3.1.1 Arquitetura Web
+### 3.1.2 Arquitetura Protocolo-Caramelo
+### 3.1.2.1 UML
+#### 3.1.2.1.1 Caso de Uso
 <img width="3126" height="1804" alt="use case diagram" src="https://github.com/user-attachments/assets/d4e7467e-6322-4a91-b111-b0ad34fe6aad" />
 
-#### 3.1.3.1.2 Diagrama de Classes
+#### 3.1.2.1.2 Diagrama de Classes
 ##### _Graphical_
 <img width="3011" height="1706" alt="graphical" src="https://github.com/user-attachments/assets/c37dd9dd-e129-4619-af98-91f6158044d0" />
 <hr>
