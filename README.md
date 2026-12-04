@@ -42,7 +42,6 @@
     <a href="#32-tecnologias-utilizadas">
       3.2 ……………………………………………… Tecnologias utilizadas
     </a>
-    <br>
     <!-- Mecânicas -->
     <br>
     <a href="#4-mecânicas">
